@@ -1,0 +1,20 @@
+{
+  "name": "emissary-docs",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Developer documentation for the Emissary Rust SDK",
+  "scripts": {
+    "build": "node scripts/site.cjs",
+    "dev": "node scripts/site.cjs --dev"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@babel/core": "7.29.13",
+    "@babel/preset-react": "7.29.7",
+    "babel-loader": "9.2.1",
+    "webpack": "5.113.0"
+  }
+}
